@@ -10,3 +10,4 @@ Discussion started with a tweet from [Jacob Matthews](https://twitter.com/jashma
 - [Copy-on-write friendly Python garbage collection](https://engineering.instagram.com/copy-on-write-friendly-python-garbage-collection-ad6ed5233ddf)
 - [Dismissing Python Garbage Collection at Instagram](https://engineering.instagram.com/dismissing-python-garbage-collection-at-instagram-4dca40b29172)
 - [Redis latency spikes and the Linux kernel: a few more details](http://antirez.com/news/84)
+- [What are side-effects / cons of Disabling Transparent Huge Pages(THP)?](https://stackoverflow.com/questions/42525327/what-are-side-effects-cons-of-disabling-transparent-huge-pagesthp)
