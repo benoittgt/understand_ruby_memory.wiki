@@ -1,0 +1,52 @@
+## Resources
+
+#### Blog post, gist, google doc :
+* The Definitive Guide to Ruby Heap Dumps by Richard Schneems ([part 1](https://blog.codeship.com/the-definitive-guide-to-ruby-heap-dumps-part-i/), [part 2](https://blog.codeship.com/the-definitive-guide-to-ruby-heap-dumps-part-ii/))
+* [How I spent two weeks hunting a memory leak in Ruby by Oleg Dashevskii](http://www.be9.io/2015/09/21/memory-leak/)
+* [What I Learned About Hunting Memory Leaks in Ruby 2.1 by Peter Wagenet](http://blog.skylight.io/hunting-for-leaks-in-ruby/)
+* [How to debug Ruby memory issues by Callum Dryden](http://eng.rightscale.com/2015/09/16/how-to-debug-ruby-memory-issues.html)
+* [Incremental Garbage Collection in Ruby 2.2 by Koichi Sasada](https://engineering.heroku.com/blogs/2015-02-04-incremental-gc/)
+* [Ruby Hacking Guide by many good people](https://ruby-hacking-guide.github.io/)
+* [Demystifying the Ruby GC by Sam Saffron](https://samsaffron.com/archive/2013/11/22/demystifying-the-ruby-gc)
+* [Finding a Ruby memory leak using a time analysis by wvengen](https://gist.github.com/wvengen/f1097651c238b2f7f11d)
+* [Google doc with Ruby memory Model](https://docs.google.com/document/d/1pVzU8w_QF44YzUCCab990Q_WZOdhpKolCIHaiXG-sPw/edit#heading=h.gh0cw4u6nbi5)
+* [Ruby 2.2.X AWS SDK memory leak by Johan Lundahl](https://gist.github.com/quezacoatl/7657854f371edcb5d8e6)
+* [Ruby 2.1: objspace.so by Aman Gupta](http://tmm1.net/ruby21-objspace/)
+* [Ruby Under The Hood: Memory Layout of an Object by	Jesus Castello](http://www.blackbytes.info/2017/04/memory-layout-of-an-object/)
+* [The Fastest Way to Generate a Heap Dump on Heroku by Richard Schneems](https://www.schneems.com/2017/05/01/the-fastest-way-to-generate-a-heap-dump-on-heroku/)
+* [The Limits of Copy-on-write: How Ruby Allocates Memory
+](https://brandur.org/ruby-memory)
+* [Malloc Can Double Multi-threaded Ruby Program Memory Usage](https://www.speedshop.co/2017/12/04/malloc-doubles-ruby-memory.html)
+
+#### Tools:
+* https://github.com/SamSaffron/memory_profiler
+* https://github.com/schneems/heapy
+* https://github.com/tmm1/rbtrace
+* https://github.com/jondot/benchmark-ipsa
+* https://github.com/schneems/derailed_benchmarks/
+* https://github.com/tmm1/stackprof
+* http://tenderlove.github.io/heap-analyzer/
+* https://github.com/michaelherold/benchmark-memory
+* https://github.com/ko1/allocation_tracer/
+* https://github.com/srawlins/allocation_stats
+
+#### Learn with PR comments and ruby issues:
+* [Demonstrates that a non-retained object is sometimes still present in the heap](https://github.com/schneems/heap_problem/pull/1)
+* [Documenting Ruby memory model](https://bugs.ruby-lang.org/issues/12020)
+* [Decreased Object Allocation in Pathname.rb](https://bugs.ruby-lang.org/issues/11375)
+* [Derailed benchmark explanations](https://github.com/schneems/derailed_benchmarks/issues/62)
+* [libgit2/rugged - Memory leak caused by diffs?](https://github.com/libgit2/rugged/issues/695#issuecomment-308582965)
+
+#### Book :
+* [Ruby under microscope](http://patshaughnessy.net/ruby-under-a-microscope)
+* [Rails speed book](https://www.railsspeed.com/)
+
+#### Videos:
+
+Youtube video playlist : https://www.youtube.com/playlist?list=PLXvaGTBVk36uIVBGKI72vqd9BFcMmPFI7
+
+#### Audio:
+* [Bikeshed episode with Aaron Patterson about Ruby and Rails upgrades, and the goal of making Ruby 3 three times faster than Ruby 2](http://bikeshed.fm/111)
+
+##### Other than youtube :
+* [GoRuCo 2010 - Aman Gupta - memprof: the ruby level memory profiler](https://vimeo.com/12748731)
