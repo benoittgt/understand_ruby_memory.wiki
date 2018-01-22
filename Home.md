@@ -9,6 +9,6 @@ Labels :
 * ⁉️ - unclear
 * ❓ - unanswered
 
-## Tanks 💕
+## Thanks 💕
 And I would love to thanks especially Richard Schneems, Aaron Patterson, Sam Saffron, Nate Berkopec, Koichi Sasada...
 
