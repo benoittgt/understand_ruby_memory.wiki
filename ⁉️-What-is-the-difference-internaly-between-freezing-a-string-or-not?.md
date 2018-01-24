@@ -85,3 +85,5 @@ It takes :
 > The first argument is the receiver. The next is the ID for the method name. The third argument is the number of method arguments, which is needed since rb_funcall() is a varargs function. [source](https://silverhammermba.github.io/emberb/c/)
 
 `rb_str_resurrect` was used in `putstring` and it duplicates the string. https://github.com/ruby/ruby/blob/36d91068ed9297cb792735f93f31d0bf186afeec/string.c#L1520-L1525
+
+So with all of that, this line call freeze method on duplicated string. So it freeze the string if it's not already done and it returns the new object.
