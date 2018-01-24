@@ -17,6 +17,7 @@
 * [The Limits of Copy-on-write: How Ruby Allocates Memory
 ](https://brandur.org/ruby-memory)
 * [Malloc Can Double Multi-threaded Ruby Program Memory Usage](https://www.speedshop.co/2017/12/04/malloc-doubles-ruby-memory.html)
+* [Reducing Memory Usage in Ruby by Tenderlove](https://tenderlovemaking.com/2018/01/23/reducing-memory-usage-in-ruby.html)
 
 #### Tools:
 * https://github.com/SamSaffron/memory_profiler
