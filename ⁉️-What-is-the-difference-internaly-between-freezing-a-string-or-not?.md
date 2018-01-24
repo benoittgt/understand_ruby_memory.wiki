@@ -20,8 +20,21 @@ If we check in irb the difference between frozen string or normal string:
 0004 leave
  => nil
 ```
+Whe we don't freeze we do : 
 
-As we can see when we freeze a string we jump to https://github.com/ruby/ruby/blob/36d91068ed9297cb792735f93f31d0bf186afeec/insns.def#L718-L730
+```c
+/* put string val. string will be copied. */
+DEFINE_INSN
+putstring
+(VALUE str)
+()
+(VALUE val)
+{
+    val = rb_str_resurrect(str);
+}
+```
+
+But when we freeze a string we jump to https://github.com/ruby/ruby/blob/36d91068ed9297cb792735f93f31d0bf186afeec/insns.def#L718-L730
 
 ```c
 DEFINE_INSN
@@ -38,18 +51,15 @@ opt_str_freeze
     }
 }
 ```
-instead of `putstring` when setting a string without freezing it
+### Explain `opt_str_freeze`
 
+Method signature is similar to `putstring, so as Tenderlove said; method *has one operand called `str` which is of type `VALUE`, and one return value called `val` which is also of type `VALUE`*.
+`BASIC_OP_UNREDEFINED_P` [is defined in `vm_core.h`](https://github.com/ruby/ruby/blob/d3173f4b13786005654490eb9b33ada8a218a80d/vm_core.h#L631). 
 ```c
-/* put string val. string will be copied. */
-DEFINE_INSN
-putstring
-(VALUE str)
-()
-(VALUE val)
-{
-    val = rb_str_resurrect(str);
-}
+#define BASIC_OP_UNREDEFINED_P(op, klass) (LIKELY((GET_VM()->redefined_flag[(op)]&(klass)) == 0))
 ```
+It takes `op` which is ??? and `klass` which is ???. 
 
-The code say:
+[`LIKELY`](https://kernelnewbies.org/FAQ/LikelyUnlikely) t
+
+For me this method check we already have the same object defined?
