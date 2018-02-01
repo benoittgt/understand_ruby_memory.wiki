@@ -19,6 +19,7 @@
 * [Malloc Can Double Multi-threaded Ruby Program Memory Usage](https://www.speedshop.co/2017/12/04/malloc-doubles-ruby-memory.html)
 * [Reducing Memory Usage in Ruby by Tenderlove](https://tenderlovemaking.com/2018/01/23/reducing-memory-usage-in-ruby.html)
 * [Tracking Object Allocation in Ruby by Jesus Castello](https://blog.codeship.com/tracking-object-allocations-in-ruby/)
+* [Spying on a Ruby process's memory allocations with eBPF by Julia Evans](https://jvns.ca/blog/2018/01/31/spying-on-a-ruby-process-s-memory-allocations/)
 
 #### Tools:
 * https://github.com/SamSaffron/memory_profiler
