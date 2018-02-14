@@ -22,6 +22,7 @@
 * [Spying on a Ruby process's memory allocations with eBPF by Julia Evans](https://jvns.ca/blog/2018/01/31/spying-on-a-ruby-process-s-memory-allocations/)
 * [CRuby Memory Slots: See Them, Tweak Them, Make Them Fast by Noah Gibbs](https://engineering.appfolio.com/appfolio-engineering/2018/1/2/how-ruby-uses-memory)
 * [Speeding up Ruby with Shared Strings by Tenderlove](https://tenderlovemaking.com/2018/02/12/speeding-up-ruby-with-shared-strings.html)
+* [The Path[name] to discovering a memory leak in Ruby by Nicholas LaMuro](http://manageiq.org/blog/2018/02/the-pathname-to-discovering-a-memory-leak-in-ruby/)
 
 #### Tools:
 * https://github.com/SamSaffron/memory_profiler
