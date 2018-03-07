@@ -24,6 +24,7 @@
 * [Speeding up Ruby with Shared Strings by Tenderlove](https://tenderlovemaking.com/2018/02/12/speeding-up-ruby-with-shared-strings.html)
 * [The Path[name] to discovering a memory leak in Ruby by Nicholas LaMuro](http://manageiq.org/blog/2018/02/the-pathname-to-discovering-a-memory-leak-in-ruby/)
 * [Reducing string duplication in Ruby by Sam Saffron](https://samsaffron.com/archive/2018/02/16/reducing-string-duplication-in-ruby)
+* ["Ruby Memory Usage Vocab Explained" by Allison McMillan](daydreamsinruby.com/ruby-memory-usage-terms-explained)
 
 #### Tools:
 * https://github.com/SamSaffron/memory_profiler
