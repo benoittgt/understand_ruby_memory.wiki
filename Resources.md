@@ -27,6 +27,7 @@
 * ["Ruby Memory Usage Vocab Explained" by Allison McMillan](daydreamsinruby.com/ruby-memory-usage-terms-explained)
 * [Ruby's external malloc problem by Sam Saffront](https://samsaffron.com/archive/2018/06/13/ruby-x27-s-external-malloc-problem)
 * [Memory Management in C Extensions – Part 1 (paid)](https://www.rubytapas.com/2018/09/17/rubytapas_anchovy_toasts_with_jeremy_evans_1/)
+* [How we halved our memory consumption in Rails with jemalloc](https://medium.com/rubyinside/how-we-halved-our-memory-consumption-in-rails-with-jemalloc-86afa4e54aa3)
 
 #### Tools:
 * https://github.com/SamSaffron/memory_profiler
