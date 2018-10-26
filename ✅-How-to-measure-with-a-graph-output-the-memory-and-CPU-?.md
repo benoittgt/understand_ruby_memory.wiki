@@ -1,4 +1,4 @@
-Sometimes it's good to display memory and CPU consumption over the time. Their is a nice too for that call [psrecord](https://github.com/astrofrog/psrecord) + matplotlib.
+Sometimes it's good to display memory and CPU consumption over time. Their is a nice too for that call [psrecord](https://github.com/astrofrog/psrecord) + matplotlib.
 
 Here an example:
 
