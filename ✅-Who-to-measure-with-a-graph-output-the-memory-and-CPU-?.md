@@ -1,0 +1,15 @@
+Sometimes it's good to display memory and CPU consumption over the time. Their is a nice too for that call [psrecord](https://github.com/astrofrog/psrecord) + matplotlib.
+
+Here an example:
+
+```ruby
+child_pid = spawn "psrecord #{Process.pid} --plot plot_#{Time.now.strftime('%H_%M_%S')}.png"
+
+a = []
+10_000_000.times { |i| a << i.to_s }
+
+puts Process.kill('SIGINT', child_pid)
+puts "continue scripting"
+```
+
+![graph](https://user-images.githubusercontent.com/8417720/47589001-38f1d880-d968-11e8-824c-9a1735f6991a.png)
