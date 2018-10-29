@@ -1,6 +1,6 @@
-Sometimes it's good to display memory and CPU consumption over time. Their is a nice too for that call [psrecord](https://github.com/astrofrog/psrecord) + matplotlib.
+Sometimes it's good to display memory and CPU consumption over time. There is a nice tool for that called [psrecord](https://github.com/astrofrog/psrecord) + matplotlib.
 
-Here an example:
+Here is an example:
 
 ```ruby
 child_pid = spawn "psrecord #{Process.pid} --plot plot_#{Time.now.strftime('%H_%M_%S')}.png"
