@@ -42,6 +42,7 @@
 * https://github.com/srawlins/allocation_stats
 * https://github.com/rbspy/rbspy
 * https://github.com/schneems/get_process_mem
+* https://github.com/tenderlove/allocation_sampler
 
 #### Learn with PR comments and ruby issues:
 * [Demonstrates that a non-retained object is sometimes still present in the heap](https://github.com/schneems/heap_problem/pull/1)
