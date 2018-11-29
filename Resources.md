@@ -45,6 +45,8 @@
 * https://github.com/rbspy/rbspy
 * https://github.com/schneems/get_process_mem
 * https://github.com/tenderlove/allocation_sampler
+* https://github.com/astrofrog/psrecord (see demo [here](https://github.com/benoittgt/understand_ruby_memory/wiki/%E2%9C%85-How-to-measure-with-a-graph-output-the-memory-and-CPU-%3F))
+* [malloc_history](https://developer.apple.com/library/archive/documentation/Performance/Conceptual/ManagingMemory/Articles/FindingPatterns.html) on OSX ([demo by Tenderlove](https://github.com/ruby/ruby/pull/2029#issuecomment-442204121) with R behind to display result as a graph)
 
 #### Learn with PR comments and ruby issues:
 * [Demonstrates that a non-retained object is sometimes still present in the heap](https://github.com/schneems/heap_problem/pull/1)
