@@ -13,3 +13,5 @@ puts "continue scripting"
 ```
 
 ![graph](https://user-images.githubusercontent.com/8417720/47589001-38f1d880-d968-11e8-824c-9a1735f6991a.png)
+
+On OSX you can also use `malloc_history` then process the result with R. See https://github.com/ruby/ruby/pull/2029#issuecomment-442204121
