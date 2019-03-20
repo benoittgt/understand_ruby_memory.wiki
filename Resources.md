@@ -30,6 +30,7 @@
 * [How we halved our memory consumption in Rails with jemalloc by Carmen Chung](https://medium.com/rubyinside/how-we-halved-our-memory-consumption-in-rails-with-jemalloc-86afa4e54aa3)
 * [Ruby memory, ActiveRecord and Draper by Benoit Tigeot](https://medium.com/appaloosa-store-engineering/ruby-memory-activerecord-and-draper-64f06abeeb34)
 * [Finding Ruby Performance Hotspots via Allocation Stats by Justin Collins](https://blog.presidentbeef.com/blog/2018/11/28/finding-ruby-performance-hotspots-via-allocation-stats/)
+* [What causes Ruby memory bloat? by Hongli Lai](https://www.joyfulbikeshedding.com/blog/2019-03-14-what-causes-ruby-memory-bloat.html)
 
 #### Tools:
 * https://github.com/SamSaffron/memory_profiler
@@ -47,6 +48,7 @@
 * https://github.com/tenderlove/allocation_sampler
 * https://github.com/astrofrog/psrecord (see demo [here](https://github.com/benoittgt/understand_ruby_memory/wiki/%E2%9C%85-How-to-measure-with-a-graph-output-the-memory-and-CPU-%3F))
 * [malloc_history](https://developer.apple.com/library/archive/documentation/Performance/Conceptual/ManagingMemory/Articles/FindingPatterns.html) on OSX ([demo by Tenderlove](https://github.com/ruby/ruby/pull/2029#issuecomment-442204121) with R behind to display result as a graph)
+* [Tool for dumping the ptmalloc2 heap into a file](https://github.com/FooBarWidget/heap_dumper_visualizer)
 
 #### Learn with PR comments and ruby issues:
 * [Demonstrates that a non-retained object is sometimes still present in the heap](https://github.com/schneems/heap_problem/pull/1)
