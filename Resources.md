@@ -32,6 +32,7 @@
 * [Finding Ruby Performance Hotspots via Allocation Stats by Justin Collins](https://blog.presidentbeef.com/blog/2018/11/28/finding-ruby-performance-hotspots-via-allocation-stats/)
 * [What causes Ruby memory bloat? by Hongli Lai](https://www.joyfulbikeshedding.com/blog/2019-03-14-what-causes-ruby-memory-bloat.html)
 * [Benchmarks for GC Compactor by Aaron Patterson](https://gist.github.com/tenderlove/99112e9fcc85d9c6c7d9d0ea40063fc6)
+* [Instance Variable Performance by Aaron Patterson](https://tenderlovemaking.com/2019/06/26/instance-variable-performance.html)
 
 #### Tools:
 * https://github.com/SamSaffron/memory_profiler
