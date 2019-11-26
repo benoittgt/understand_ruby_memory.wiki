@@ -1,7 +1,7 @@
 ## Resources
 
 #### Blog post, gist, google doc :
-* The Definitive Guide to Ruby Heap Dumps by Richard Schneems ([part 1](https://blog.codeship.com/the-definitive-guide-to-ruby-heap-dumps-part-i/), [part 2](https://blog.codeship.com/the-definitive-guide-to-ruby-heap-dumps-part-ii/))
+* The Definitive Guide to Ruby Heap Dumps by Richard Schneeman ([part 1](https://blog.codeship.com/the-definitive-guide-to-ruby-heap-dumps-part-i/), [part 2](https://blog.codeship.com/the-definitive-guide-to-ruby-heap-dumps-part-ii/))
 * [How I spent two weeks hunting a memory leak in Ruby by Oleg Dashevskii](http://www.be9.io/2015/09/21/memory-leak/)
 * [What I Learned About Hunting Memory Leaks in Ruby 2.1 by Peter Wagenet](http://blog.skylight.io/hunting-for-leaks-in-ruby/)
 * [How to debug Ruby memory issues by Callum Dryden](http://eng.rightscale.com/2015/09/16/how-to-debug-ruby-memory-issues.html)
@@ -13,7 +13,7 @@
 * [Ruby 2.2.X AWS SDK memory leak by Johan Lundahl](https://gist.github.com/quezacoatl/7657854f371edcb5d8e6)
 * [Ruby 2.1: objspace.so by Aman Gupta](http://tmm1.net/ruby21-objspace/)
 * [Ruby Under The Hood: Memory Layout of an Object by	Jesus Castello](http://www.blackbytes.info/2017/04/memory-layout-of-an-object/)
-* [The Fastest Way to Generate a Heap Dump on Heroku by Richard Schneems](https://www.schneems.com/2017/05/01/the-fastest-way-to-generate-a-heap-dump-on-heroku/)
+* [The Fastest Way to Generate a Heap Dump on Heroku by Richard Schneeman](https://www.schneems.com/2017/05/01/the-fastest-way-to-generate-a-heap-dump-on-heroku/)
 * [The Limits of Copy-on-write: How Ruby Allocates Memory
 ](https://brandur.org/ruby-memory)
 * [Malloc Can Double Multi-threaded Ruby Program Memory Usage](https://www.speedshop.co/2017/12/04/malloc-doubles-ruby-memory.html)
@@ -33,6 +33,8 @@
 * [What causes Ruby memory bloat? by Hongli Lai](https://www.joyfulbikeshedding.com/blog/2019-03-14-what-causes-ruby-memory-bloat.html)
 * [Benchmarks for GC Compactor by Aaron Patterson](https://gist.github.com/tenderlove/99112e9fcc85d9c6c7d9d0ea40063fc6)
 * [Instance Variable Performance by Aaron Patterson](https://tenderlovemaking.com/2019/06/26/instance-variable-performance.html)
+* [Why does my App's Memory Use Grow Over Time?
+ by Richard Schneeman](https://www.schneems.com/2019/11/07/why-does-my-apps-memory-usage-grow-asymptotically-over-time/)
 
 #### Tools:
 * https://github.com/SamSaffron/memory_profiler
