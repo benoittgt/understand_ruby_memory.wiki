@@ -35,6 +35,7 @@
 * [Instance Variable Performance by Aaron Patterson](https://tenderlovemaking.com/2019/06/26/instance-variable-performance.html)
 * [Why does my App's Memory Use Grow Over Time?
  by Richard Schneeman](https://www.schneems.com/2019/11/07/why-does-my-apps-memory-usage-grow-asymptotically-over-time/)
+* [Tracking a Ruby memory leak in 2021](https://medium.com/klaxit-techblog/tracking-a-ruby-memory-leak-in-2021-9eb56575f731)
 
 #### Tools:
 * https://github.com/SamSaffron/memory_profiler
