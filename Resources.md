@@ -37,6 +37,7 @@
  by Richard Schneeman](https://www.schneems.com/2019/11/07/why-does-my-apps-memory-usage-grow-asymptotically-over-time/)
 * [Tracking a Ruby memory leak in 2021 by Ulysse BUONOMO
 Ulysse BUONOMO](https://medium.com/klaxit-techblog/tracking-a-ruby-memory-leak-in-2021-9eb56575f731)
+* [Garbage Collection in Ruby](https://blog.peterzhu.ca/notes-on-ruby-gc/) by Peter Zhu
 
 #### Tools:
 * https://github.com/SamSaffron/memory_profiler
